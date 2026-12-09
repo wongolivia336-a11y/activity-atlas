@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#087d7e">
+  <title>Activity Atlas — Behavior Research Workbench</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="src/microscope.css">
+</head>
+<body>
+  <aside class="desktop-rail" aria-label="桌面快捷方式" id="desktop-rail"></aside>
+  <main class="desktop">
+    <section class="shell" id="workbench" aria-label="Activity Atlas 工作台">
+      <header class="titlebar">
+        <div class="window-title"><span class="window-mark" aria-hidden="true">▣</span> Activity Atlas™ — Behavior Research Workbench</div>
+        <div class="window-controls"><button aria-label="最小化" data-action="window-control" data-command="minimize">_</button><button aria-label="最大化" data-action="window-control" data-command="maximize">□</button><button aria-label="关闭" data-action="window-control" data-command="close">×</button></div>
+      </header>
+      <nav class="classic-menu" aria-label="经典菜单" id="classic-menu"></nav>
+      <header class="masthead">
+        <div><div class="eyebrow">FIELD RESEARCH SOFTWARE / 1995–2026</div><h1>Activity<em> Atlas.</em></h1><p>行为显微镜 · 人类活动模拟与服务机会挖掘工具</p></div>
+        <div class="masthead-side"><div class="globe" aria-hidden="true">◉</div><div class="build-stamp">PROJECT: MALL_001<br>ENGINE: LOCAL / ABM<br><strong>● SYNTHETIC MODE</strong><br>BUILD 0.3.0</div></div>
+      </header>
+      <nav class="module-tabs" id="module-tabs" aria-label="核心模块"></nav>
+      <div id="app" class="app-page" tabindex="-1">
+        <div class="loading-state"><strong>行为显微镜 / Behavior Microscope</strong><p>加载离线研究工作台…</p></div>
+      </div>
+      <footer class="statusbar"><span id="footer-status">Synthetic data · Local only</span><span>Activity Atlas / UX Research Lab · <a href="prototype/index.html">V0.2 baseline</a></span></footer>
+    </section>
+  </main>
+  <footer class="taskbar"><button class="start-button" id="start-button">▦ Start</button><button class="task-button active" data-action="restore-window">▣ Activity Atlas.exe</button><button class="task-button" data-open="discover">▤ Gap Explorer</button><div class="system-tray"><span>◉ LOCAL / SYNTHETIC</span><span id="desktop-clock">18:00</span></div></footer>
+  <div class="start-menu hidden" id="start-menu" role="menu"></div>
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+  <script defer src="src/schema.js"></script>
+  <script defer src="src/legacy-engine.js"></script>
+  <script defer src="src/engine.js"></script>
+  <script defer src="src/selectors.js"></script>
+  <script defer src="src/gaps.js"></script>
+  <script defer src="src/state.js"></script>
+  <script defer src="src/world-renderer.js"></script>
+  <script defer src="src/microscope.js"></script>
+  <script defer src="src/exports.js"></script>
+  <script defer src="src/app.js"></script>
+</body>
+</html>
