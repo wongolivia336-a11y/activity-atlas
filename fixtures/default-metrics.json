@@ -1,0 +1,50 @@
+{
+  "baseline": {
+    "agents": 24,
+    "events": 1389,
+    "gaps": 324,
+    "counts": {
+      "信息缺口": 55,
+      "流程缺口": 66,
+      "时间缺口": 51,
+      "触点缺口": 89,
+      "协作缺口": 16,
+      "空间缺口": 47
+    },
+    "meanEndSeconds": 4657.083333333333,
+    "gapTimeSeconds": 8374,
+    "switched": 24
+  },
+  "smart": {
+    "agents": 24,
+    "events": 1253,
+    "gaps": 164,
+    "counts": {
+      "信息缺口": 36,
+      "流程缺口": 32,
+      "时间缺口": 28,
+      "触点缺口": 24,
+      "协作缺口": 16,
+      "空间缺口": 28
+    },
+    "meanEndSeconds": 4493.791666666667,
+    "gapTimeSeconds": 4623,
+    "switched": 24
+  },
+  "robot": {
+    "agents": 24,
+    "events": 1332,
+    "gaps": 267,
+    "counts": {
+      "信息缺口": 52,
+      "流程缺口": 32,
+      "时间缺口": 51,
+      "触点缺口": 72,
+      "协作缺口": 16,
+      "空间缺口": 44
+    },
+    "meanEndSeconds": 4627.041666666667,
+    "gapTimeSeconds": 7101,
+    "switched": 24
+  }
+}
